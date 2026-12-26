@@ -1,0 +1,15 @@
+[package]
+name = "gpu-cloth-sim"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bytemuck = { version = "1.25.2", features = ["derive"] }
+glam = { version = "0.34.4", features = ["bytemuck"] }
+pollster = "1.0.3"
+wgpu = "31.0.1"
+winit = "0.30"
+
+[[bench]]
+name = "step"
+harness = false
